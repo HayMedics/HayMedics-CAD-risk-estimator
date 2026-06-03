@@ -1,0 +1,37 @@
+{
+  "model_name": "Stacking(top4)+LR",
+  "version": "1.0.0",
+  "seed": 42,
+  "feature_order": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "chosen_threshold": 0.12,
+  "thresholds": {
+    "youden": 0.6214765745820706,
+    "f2": 0.12,
+    "cost_10_1": 0.12
+  },
+  "test_metrics": {
+    "roc_auc": 0.935064935064935,
+    "auc_pr": 0.9466282341325118,
+    "recall_at_threshold": 1.0,
+    "brier": 0.10920277052012121
+  },
+  "missing_codes": {
+    "ca": "value 4 -> NaN",
+    "thal": "value 0 -> NaN"
+  },
+  "training_prevalence": 0.5414364640883977
+}
